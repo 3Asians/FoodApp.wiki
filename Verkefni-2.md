@@ -1,1 +1,1 @@
-🥇 
+We are going to use Svelte.js
