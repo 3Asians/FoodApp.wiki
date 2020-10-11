@@ -1,1 +1,1 @@
-We are going to use Svelte.js
+We are going to use Sveltejs, use icon from material.io, 
