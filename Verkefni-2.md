@@ -1,2 +1,2 @@
-We are going to use Sveltejs,icon and other designs from material.io and google map
+We are going to use Sveltejs, icon and other designs from material.io and google map
 Anh will focus on JS, I'll be focusing on CSS and little on JS, Guðrún will be working on Database and Map. If there's a problem then we will help each other.
