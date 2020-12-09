@@ -1,6 +1,7 @@
 ## Hversu löngum tima við eyddum í verkefnið
 
 #### Anh:
+Ég eyddi mestum tíma að læra hvernig nota Svelte. Það tók fyrstu vikur í routing og þá byrjaði ég að vinna í fetch og sort data. Ég eyddi nokkra daga í svelte-sortable en það virkaði ekki. Síðan notaði ég sort() method í javascript. Það tók líka svo langan tíma að búa til eigin vefsíðu fyrir hvern veitingastað en ég náði ekki að tengja það við lista vefsíðu. Ég las smá um að scrapea data en mér finnst það of erfitt. Ég reyndi líka að vinna með map api en gékk mjög illa, svo ég bað Lorraine að hjálpa mér. Við eyddum 4 tíma í það, síðan ákváðum að nota google my maps og iframe í staðinn.
 
 
 
