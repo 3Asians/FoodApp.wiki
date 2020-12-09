@@ -17,4 +17,4 @@ Skoðaði Svelta í góðan tima í byrjun til að læra.
 
 ## Niðurstöður
 
-Okkur tókst að Scrapea vefsíður og láta listina að virka. Í staðinn fyrir að láta menu að vera eigin vefsíðu við notuðum show og hide takka til að sýna menu á lista vefsíðu. Við slepptum log in og log out og svo Filter og Search til að leita af veitingastað því að það var allt of flókið að gera það með Svelte. 
+Okkur tókst að Scrapea vefsíður og láta listin að virka. Í staðinn fyrir að láta menu að vera eigin vefsíðu við notuðum show og hide takka til að sýna menu á lista vefsíðu. Við slepptum log in og log out og svo Filter og Search til að leita af veitingastað því að það var allt of flókið að gera það með Svelte. 
