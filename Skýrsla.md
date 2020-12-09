@@ -5,7 +5,7 @@
 
 
 #### Lorraine:
-Ég eyddi mestum tíma í CSS og læra Svelte, ég notaði bara Svelte til að laga error fyrir deployment og láta Tailwind að virka. Ég lærði líka á TailwindCSS sem gekk vel og er auðvelt að skilja. Ég bætti líka global.css og harðkóðaði smá því að ég gat ekki gert dropdown menu frá Tailwind. Ég og Anh eyddum 4 tíma í að láta Map API að virka. Við reyndum first að nota [Mapbox](https://svelte.dev/tutorial/context-api) sem er frá Svelte map tutorial en það virkaði ekki, við notuðum svo Google Maps Api en virkar ekki heldur. Við gáfumst upp og notuðum [GoogleMyMaps](https://www.google.com/maps/d/) í staðinn það sem þú getur búið til Map frá Google og bætt Pinnar.
+Ég eyddi mestum tíma í CSS og læra Svelte, ég notaði bara Svelte til að laga error fyrir deployment og láta Tailwind að virka. Ég lærði líka á TailwindCSS sem gekk vel og er auðvelt að skilja. Ég bætti líka global.css og harðkóðaði smá því að ég gat ekki gert dropdown menu frá Tailwind. Ég og Anh eyddum 4 tíma í að láta Map API að virka. Við reyndum first að nota [Mapbox](https://svelte.dev/tutorial/context-api) sem er frá Svelte map tutorial en það virkaði ekki, við notuðum svo Google Maps Api en virkar ekki heldur. Við gáfumst upp og notuðum [GoogleMyMaps](https://www.google.com/maps/d/) í staðinn það sem þú getur búið til Map frá Google og bætt Pins.
 
 
 
